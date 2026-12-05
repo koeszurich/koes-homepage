@@ -5,8 +5,6 @@ import Events from "@/components/Events";
 import Team from "@/components/Team";
 import FAQ from "@/components/FAQ";
 import History from "@/components/History";
-import Fotos from "@/components/Fotos";
-import AlbumDialog from "@/components/AlbumDialog";
 import Footer from "@/components/Footer";
 
 const Index = () => {
@@ -16,12 +14,10 @@ const Index = () => {
       <main>
         <Hero />
         <Events />
-        <Fotos />
         <Team />
         <FAQ />
         <History />
       </main>
-      <AlbumDialog />
       <Footer />
     </div>
   );

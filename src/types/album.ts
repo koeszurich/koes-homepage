@@ -1,6 +1,6 @@
 /** Shapes returned by the gallery API of `api.koes.ch`. */
 
-export type AlbumVisibility = 'public' | 'unlisted' | 'private';
+export type AlbumVisibility = 'public' | 'private';
 
 export interface Album {
   id: string;
@@ -16,6 +16,8 @@ export interface Album {
 }
 
 export interface AlbumImage {
+  /** Bundled public Instagram image, when the source is the local archive. */
+  src?: string;
   id: string;
   description: string | null;
   /** Display dimensions of the original, EXIF orientation already applied. */

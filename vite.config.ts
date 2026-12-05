@@ -8,7 +8,8 @@ export default defineConfig(({ mode }) => ({
   base: "/",
   server: {
     host: "::",
-    port: 8080,
+    port: 5174,
+    proxy: { "/gallery": "http://127.0.0.1:8080" },
   },
   plugins: [
     react(),
